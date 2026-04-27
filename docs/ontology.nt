@@ -1,0 +1,939 @@
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Ontology> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology> <http://purl.org/dc/terms/description> "Ontology for representing high-risk medical devices, manufacturers, risks, incidents and field safety corrective actions under MDR and IVDR."@en .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology> <http://purl.org/dc/terms/title> "European High-Risk Medical Device Ontology"@en .
+# 
+# 
+# #################################################################
+# #
+# #    Annotation properties
+# #
+# #################################################################
+# 
+# 
+# http://purl.org/dc/terms/description
+<http://purl.org/dc/terms/description> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://purl.org/dc/terms/title
+<http://purl.org/dc/terms/title> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://www.w3.org/2004/02/skos/core#definition
+<http://www.w3.org/2004/02/skos/core#definition> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# 
+# 
+# #################################################################
+# #
+# #    Datatypes
+# #
+# #################################################################
+# 
+# 
+# http://www.w3.org/2001/XMLSchema#date
+<http://www.w3.org/2001/XMLSchema#date> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2000/01/rdf-schema#Datatype> .
+# 
+# 
+# 
+# #################################################################
+# #
+# #    Object Properties
+# #
+# #################################################################
+# 
+# 
+# http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#affectsDeviceType
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#affectsDeviceType> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#affectsDeviceType> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#Risk> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#affectsDeviceType> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#DeviceType> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#affectsDeviceType> <http://www.w3.org/2000/01/rdf-schema#comment> "Relates a risk to the type of device it may affect."@en .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#affectsDeviceType> <http://www.w3.org/2000/01/rdf-schema#label> "affectsDeviceType"@en .
+# 
+# http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#correctsIncident
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#correctsIncident> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#correctsIncident> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#FieldSafetyCorrectiveAction> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#correctsIncident> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#Incident> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#correctsIncident> <http://www.w3.org/2000/01/rdf-schema#comment> "Relates a field safety corrective action to the incident it addresses."@en .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#correctsIncident> <http://www.w3.org/2000/01/rdf-schema#label> "correctsIncident"@en .
+# 
+# http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#hasActionType
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#hasActionType> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#hasActionType> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#FieldSafetyCorrectiveAction> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#hasActionType> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#CorrectiveActionType> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#hasActionType> <http://www.w3.org/2000/01/rdf-schema#comment> "Relates a corrective action to its action type."@en .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#hasActionType> <http://www.w3.org/2000/01/rdf-schema#label> "hasActionType"@en .
+# 
+# http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#hasAssociatedRisk
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#hasAssociatedRisk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#hasAssociatedRisk> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#Incident> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#hasAssociatedRisk> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#Risk> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#hasAssociatedRisk> <http://www.w3.org/2000/01/rdf-schema#comment> "Relates an incident to an associated risk."@en .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#hasAssociatedRisk> <http://www.w3.org/2000/01/rdf-schema#label> "hasAssociatedRisk"@en .
+# 
+# http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#hasDeviceType
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#hasDeviceType> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#hasDeviceType> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#MedicalDevice> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#hasDeviceType> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#DeviceType> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#hasDeviceType> <http://www.w3.org/2000/01/rdf-schema#comment> "Relates a medical device to its device type."@en .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#hasDeviceType> <http://www.w3.org/2000/01/rdf-schema#label> "hasDeviceType"@en .
+# 
+# http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#hasIncidentType
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#hasIncidentType> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#hasIncidentType> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#Incident> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#hasIncidentType> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#IncidentType> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#hasIncidentType> <http://www.w3.org/2000/01/rdf-schema#comment> "Relates an incident to its incident type."@en .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#hasIncidentType> <http://www.w3.org/2000/01/rdf-schema#label> "hasIncidentType"@en .
+# 
+# http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#hasManufacturer
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#hasManufacturer> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#hasManufacturer> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#MedicalDevice> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#hasManufacturer> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#Manufacturer> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#hasManufacturer> <http://www.w3.org/2000/01/rdf-schema#comment> "Relates a medical device to its responsible manufacturer."@en .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#hasManufacturer> <http://www.w3.org/2000/01/rdf-schema#label> "hasManufacturer"@en .
+# 
+# http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#hasPatientSex
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#hasPatientSex> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#hasPatientSex> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#Incident> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#hasPatientSex> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#PatientSex> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#hasPatientSex> <http://www.w3.org/2000/01/rdf-schema#comment> "Relates an incident to the sex category of the affected patient."@en .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#hasPatientSex> <http://www.w3.org/2000/01/rdf-schema#label> "hasPatientSex"@en .
+# 
+# http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#hasProbability
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#hasProbability> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#hasProbability> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#Risk> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#hasProbability> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#ProbabilityLevel> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#hasProbability> <http://www.w3.org/2000/01/rdf-schema#comment> "Relates a risk to its probability level."@en .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#hasProbability> <http://www.w3.org/2000/01/rdf-schema#label> "hasProbability"@en .
+# 
+# http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#hasRiskClass
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#hasRiskClass> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#hasRiskClass> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#MedicalDevice> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#hasRiskClass> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#RiskClass> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#hasRiskClass> <http://www.w3.org/2000/01/rdf-schema#comment> "Relates a medical device to its regulatory risk class."@en .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#hasRiskClass> <http://www.w3.org/2000/01/rdf-schema#label> "hasRiskClass"@en .
+# 
+# http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#hasSeverity
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#hasSeverity> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#hasSeverity> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#Risk> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#hasSeverity> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#SeverityLevel> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#hasSeverity> <http://www.w3.org/2000/01/rdf-schema#comment> "Relates a risk to its severity level."@en .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#hasSeverity> <http://www.w3.org/2000/01/rdf-schema#label> "hasSeverity"@en .
+# 
+# http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#hasStatus
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#hasStatus> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#hasStatus> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#FieldSafetyCorrectiveAction> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#hasStatus> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#ActionStatus> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#hasStatus> <http://www.w3.org/2000/01/rdf-schema#comment> "Relates a corrective action to its current status."@en .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#hasStatus> <http://www.w3.org/2000/01/rdf-schema#label> "hasStatus"@en .
+# 
+# http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#involvesDevice
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#involvesDevice> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#involvesDevice> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#Incident> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#involvesDevice> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#MedicalDevice> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#involvesDevice> <http://www.w3.org/2000/01/rdf-schema#comment> "Relates an incident to the medical device involved."@en .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#involvesDevice> <http://www.w3.org/2000/01/rdf-schema#label> "involvesDevice"@en .
+# 
+# http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#locatedIn
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#locatedIn> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#locatedIn> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#Manufacturer> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#locatedIn> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#Country> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#locatedIn> <http://www.w3.org/2000/01/rdf-schema#comment> "Relates a manufacturer to the country where it is located."@en .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#locatedIn> <http://www.w3.org/2000/01/rdf-schema#label> "locatedIn"@en .
+# 
+# http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#regulatedUnder
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#regulatedUnder> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#regulatedUnder> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#MedicalDevice> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#regulatedUnder> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#RegulatoryFramework> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#regulatedUnder> <http://www.w3.org/2000/01/rdf-schema#comment> "Relates a medical device to the applicable European regulatory framework."@en .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#regulatedUnder> <http://www.w3.org/2000/01/rdf-schema#label> "regulatedUnder"@en .
+# 
+# http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#reportedBy
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#reportedBy> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#reportedBy> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#Incident> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#reportedBy> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#Manufacturer> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#reportedBy> <http://www.w3.org/2000/01/rdf-schema#comment> "Relates an incident to the manufacturer or entity that reported it."@en .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#reportedBy> <http://www.w3.org/2000/01/rdf-schema#label> "reportedBy"@en .
+# 
+# http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#reportedInCountry
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#reportedInCountry> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#reportedInCountry> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#Incident> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#reportedInCountry> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#Country> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#reportedInCountry> <http://www.w3.org/2000/01/rdf-schema#comment> "Relates an incident to the country where it was reported."@en .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#reportedInCountry> <http://www.w3.org/2000/01/rdf-schema#label> "reportedInCountry"@en .
+# 
+# http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#supervisedBy
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#supervisedBy> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#supervisedBy> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#Manufacturer> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#supervisedBy> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#CompetentAuthority> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#supervisedBy> <http://www.w3.org/2000/01/rdf-schema#comment> "Relates a manufacturer to its competent authority."@en .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#supervisedBy> <http://www.w3.org/2000/01/rdf-schema#label> "supervisedBy"@en .
+# 
+# 
+# 
+# #################################################################
+# #
+# #    Data properties
+# #
+# #################################################################
+# 
+# 
+# http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#actionDate
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#actionDate> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#actionDate> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#FieldSafetyCorrectiveAction> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#actionDate> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#date> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#actionDate> <http://www.w3.org/2000/01/rdf-schema#comment> "Stores the date when a field safety corrective action was initiated or published."@en .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#actionDate> <http://www.w3.org/2000/01/rdf-schema#label> "actionDate"@en .
+# 
+# http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#authorizationNumber
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#authorizationNumber> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#authorizationNumber> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#Manufacturer> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#authorizationNumber> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#authorizationNumber> <http://www.w3.org/2000/01/rdf-schema#comment> "Stores the regulatory authorization number assigned to a manufacturer."@en .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#authorizationNumber> <http://www.w3.org/2000/01/rdf-schema#label> "authorizationNumber"@en .
+# 
+# http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#closureDate
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#closureDate> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#closureDate> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#FieldSafetyCorrectiveAction> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#closureDate> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#date> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#closureDate> <http://www.w3.org/2000/01/rdf-schema#comment> "Stores the date when a field safety corrective action was closed."@en .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#closureDate> <http://www.w3.org/2000/01/rdf-schema#label> "closureDate"@en .
+# 
+# http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#contactEmail
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#contactEmail> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#contactEmail> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#Manufacturer> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#contactEmail> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#contactEmail> <http://www.w3.org/2000/01/rdf-schema#comment> "Stores the contact email address of a manufacturer."@en .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#contactEmail> <http://www.w3.org/2000/01/rdf-schema#label> "contactEmail"@en .
+# 
+# http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#correctiveActionTaken
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#correctiveActionTaken> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#correctiveActionTaken> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#Incident> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#correctiveActionTaken> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#boolean> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#correctiveActionTaken> <http://www.w3.org/2000/01/rdf-schema#comment> "Indicates whether a corrective action was taken for an incident."@en .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#correctiveActionTaken> <http://www.w3.org/2000/01/rdf-schema#label> "correctiveActionTaken"@en .
+# 
+# http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#countriesAffected
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#countriesAffected> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#countriesAffected> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#FieldSafetyCorrectiveAction> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#countriesAffected> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#countriesAffected> <http://www.w3.org/2000/01/rdf-schema#comment> "Stores the countries affected by a field safety corrective action."@en .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#countriesAffected> <http://www.w3.org/2000/01/rdf-schema#label> "countriesAffected"@en .
+# 
+# http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#description
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#description> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#description> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#Risk> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#description> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#description> <http://www.w3.org/2000/01/rdf-schema#comment> "Stores a textual description of the resource."@en .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#description> <http://www.w3.org/2000/01/rdf-schema#label> "description"@en .
+# 
+# http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#detectionDate
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#detectionDate> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#detectionDate> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#Incident> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#detectionDate> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#date> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#detectionDate> <http://www.w3.org/2000/01/rdf-schema#comment> "Stores the date when an incident was detected."@en .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#detectionDate> <http://www.w3.org/2000/01/rdf-schema#label> "detectionDate"@en .
+# 
+# http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#deviceId
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#deviceId> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#deviceId> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#MedicalDevice> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#deviceId> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#deviceId> <http://www.w3.org/2000/01/rdf-schema#comment> "Stores the unique identifier of a medical device."@en .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#deviceId> <http://www.w3.org/2000/01/rdf-schema#label> "deviceId"@en .
+# 
+# http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#deviceName
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#deviceName> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#deviceName> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#MedicalDevice> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#deviceName> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#deviceName> <http://www.w3.org/2000/01/rdf-schema#comment> "Stores the commercial or descriptive name of a medical device."@en .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#deviceName> <http://www.w3.org/2000/01/rdf-schema#label> "deviceName"@en .
+# 
+# http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#devicesAffected
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#devicesAffected> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#devicesAffected> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#FieldSafetyCorrectiveAction> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#devicesAffected> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#devicesAffected> <http://www.w3.org/2000/01/rdf-schema#comment> "Stores the number of devices affected by a field safety corrective action."@en .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#devicesAffected> <http://www.w3.org/2000/01/rdf-schema#label> "devicesAffected"@en .
+# 
+# http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#eudamedFscaRef
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#eudamedFscaRef> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#eudamedFscaRef> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#FieldSafetyCorrectiveAction> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#eudamedFscaRef> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#eudamedFscaRef> <http://www.w3.org/2000/01/rdf-schema#comment> "Stores the EUDAMED reference assigned to a field safety corrective action."@en .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#eudamedFscaRef> <http://www.w3.org/2000/01/rdf-schema#label> "eudamedFscaRef"@en .
+# 
+# http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#eudamedIncidentRef
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#eudamedIncidentRef> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#eudamedIncidentRef> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#Incident> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#eudamedIncidentRef> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#eudamedIncidentRef> <http://www.w3.org/2000/01/rdf-schema#comment> "Stores the EUDAMED reference assigned to an incident."@en .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#eudamedIncidentRef> <http://www.w3.org/2000/01/rdf-schema#label> "eudamedIncidentRef"@en .
+# 
+# http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#eudamedSrn
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#eudamedSrn> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#eudamedSrn> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#Manufacturer> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#eudamedSrn> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#eudamedSrn> <http://www.w3.org/2000/01/rdf-schema#comment> "Stores the single registration number assigned to a manufacturer in EUDAMED."@en .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#eudamedSrn> <http://www.w3.org/2000/01/rdf-schema#label> "eudamedSrn"@en .
+# 
+# http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#eventDate
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#eventDate> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#eventDate> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#Incident> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#eventDate> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#date> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#eventDate> <http://www.w3.org/2000/01/rdf-schema#comment> "Stores the date when the incident event occurred."@en .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#eventDate> <http://www.w3.org/2000/01/rdf-schema#label> "eventDate"@en .
+# 
+# http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#fscaId
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#fscaId> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#fscaId> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#FieldSafetyCorrectiveAction> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#fscaId> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#fscaId> <http://www.w3.org/2000/01/rdf-schema#comment> "Stores the unique identifier of a field safety corrective action."@en .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#fscaId> <http://www.w3.org/2000/01/rdf-schema#label> "fscaId"@en .
+# 
+# http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#imdrfCode
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#imdrfCode> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#imdrfCode> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#Risk> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#imdrfCode> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#imdrfCode> <http://www.w3.org/2000/01/rdf-schema#comment> "Stores the IMDRF code associated with a risk."@en .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#imdrfCode> <http://www.w3.org/2000/01/rdf-schema#label> "imdrfCode"@en .
+# 
+# http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#incidentId
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#incidentId> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#incidentId> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#Incident> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#incidentId> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#incidentId> <http://www.w3.org/2000/01/rdf-schema#comment> "Stores the unique identifier of an incident."@en .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#incidentId> <http://www.w3.org/2000/01/rdf-schema#label> "incidentId"@en .
+# 
+# http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#intendedPurpose
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#intendedPurpose> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#intendedPurpose> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#MedicalDevice> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#intendedPurpose> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#intendedPurpose> <http://www.w3.org/2000/01/rdf-schema#comment> "Stores the intended medical purpose of a device."@en .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#intendedPurpose> <http://www.w3.org/2000/01/rdf-schema#label> "intendedPurpose"@en .
+# 
+# http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#isActive
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#isActive> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#isActive> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#MedicalDevice> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#isActive> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#boolean> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#isActive> <http://www.w3.org/2000/01/rdf-schema#comment> "Indicates whether a medical device is active."@en .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#isActive> <http://www.w3.org/2000/01/rdf-schema#label> "isActive"@en .
+# 
+# http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#isIVD
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#isIVD> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#isIVD> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#MedicalDevice> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#isIVD> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#boolean> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#isIVD> <http://www.w3.org/2000/01/rdf-schema#comment> "Indicates whether a medical device is an in vitro diagnostic device."@en .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#isIVD> <http://www.w3.org/2000/01/rdf-schema#label> "isIVD"@en .
+# 
+# http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#isImplantable
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#isImplantable> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#isImplantable> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#MedicalDevice> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#isImplantable> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#boolean> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#isImplantable> <http://www.w3.org/2000/01/rdf-schema#comment> "Indicates whether a medical device is implantable."@en .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#isImplantable> <http://www.w3.org/2000/01/rdf-schema#label> "isImplantable"@en .
+# 
+# http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#isReusable
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#isReusable> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#isReusable> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#MedicalDevice> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#isReusable> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#boolean> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#isReusable> <http://www.w3.org/2000/01/rdf-schema#comment> "Indicates whether a medical device is reusable."@en .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#isReusable> <http://www.w3.org/2000/01/rdf-schema#label> "isReusable"@en .
+# 
+# http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#manufacturerId
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#manufacturerId> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#manufacturerId> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#Manufacturer> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#manufacturerId> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#manufacturerId> <http://www.w3.org/2000/01/rdf-schema#comment> "Stores the unique identifier of a manufacturer."@en .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#manufacturerId> <http://www.w3.org/2000/01/rdf-schema#label> "manufacturerId"@en .
+# 
+# http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#manufacturerName
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#manufacturerName> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#manufacturerName> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#Manufacturer> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#manufacturerName> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#manufacturerName> <http://www.w3.org/2000/01/rdf-schema#comment> "Stores the name of a manufacturer."@en .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#manufacturerName> <http://www.w3.org/2000/01/rdf-schema#label> "manufacturerName"@en .
+# 
+# http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#outcome
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#outcome> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#outcome> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#Incident> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#outcome> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#outcome> <http://www.w3.org/2000/01/rdf-schema#comment> "Stores the outcome or consequence of a reported incident."@en .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#outcome> <http://www.w3.org/2000/01/rdf-schema#label> "outcome"@en .
+# 
+# http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#patientAge
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#patientAge> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#patientAge> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#Incident> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#patientAge> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#patientAge> <http://www.w3.org/2000/01/rdf-schema#comment> "Stores the age of the patient affected by an incident."@en .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#patientAge> <http://www.w3.org/2000/01/rdf-schema#label> "patientAge"@en .
+# 
+# http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#reportDate
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#reportDate> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#reportDate> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#Incident> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#reportDate> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#date> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#reportDate> <http://www.w3.org/2000/01/rdf-schema#comment> "Stores the date when an incident was reported."@en .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#reportDate> <http://www.w3.org/2000/01/rdf-schema#label> "reportDate"@en .
+# 
+# http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#riskId
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#riskId> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#riskId> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#Risk> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#riskId> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#riskId> <http://www.w3.org/2000/01/rdf-schema#comment> "Stores the unique identifier of a risk."@en .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#riskId> <http://www.w3.org/2000/01/rdf-schema#label> "riskId"@en .
+# 
+# http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#riskName
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#riskName> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#riskName> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#Risk> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#riskName> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#riskName> <http://www.w3.org/2000/01/rdf-schema#comment> "Stores the descriptive name of a risk."@en .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#riskName> <http://www.w3.org/2000/01/rdf-schema#label> "riskName"@en .
+# 
+# http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#scope
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#scope> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#scope> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#FieldSafetyCorrectiveAction> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#scope> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#scope> <http://www.w3.org/2000/01/rdf-schema#comment> "Stores the scope of a field safety corrective action."@en .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#scope> <http://www.w3.org/2000/01/rdf-schema#label> "scope"@en .
+# 
+# http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#udiDi
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#udiDi> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#udiDi> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#MedicalDevice> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#udiDi> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#udiDi> <http://www.w3.org/2000/01/rdf-schema#comment> "Stores the UDI-DI identifier assigned to a medical device."@en .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#udiDi> <http://www.w3.org/2000/01/rdf-schema#label> "udiDi"@en .
+# 
+# 
+# 
+# #################################################################
+# #
+# #    Classes
+# #
+# #################################################################
+# 
+# 
+# http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#ActionStatus
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#ActionStatus> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#ActionStatus> <http://www.w3.org/2000/01/rdf-schema#comment> "The current status of a field safety corrective action."@en .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#ActionStatus> <http://www.w3.org/2000/01/rdf-schema#label> "ActionStatus"@en .
+# 
+# http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#ActiveDevice
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#ActiveDevice> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#ActiveDevice> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#MedicalDevice> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#ActiveDevice> <http://www.w3.org/2000/01/rdf-schema#comment> "ActiveDevice concept in the medical device ontology."@en .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#ActiveDevice> <http://www.w3.org/2000/01/rdf-schema#label> "ActiveDevice"@en .
+# 
+# http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#ActiveImplant
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#ActiveImplant> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#ActiveImplant> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#MedicalDevice> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#ActiveImplant> <http://www.w3.org/2000/01/rdf-schema#comment> "ActiveImplant concept in the medical device ontology."@en .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#ActiveImplant> <http://www.w3.org/2000/01/rdf-schema#label> "ActiveImplant"@en .
+# 
+# http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#AdverseEvent
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#AdverseEvent> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#AdverseEvent> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#Incident> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#AdverseEvent> <http://www.w3.org/2000/01/rdf-schema#comment> "AdverseEvent concept in the medical device ontology."@en .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#AdverseEvent> <http://www.w3.org/2000/01/rdf-schema#label> "AdverseEvent"@en .
+# 
+# http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#BiologicalRisk
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#BiologicalRisk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#BiologicalRisk> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#Risk> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#BiologicalRisk> <http://www.w3.org/2000/01/rdf-schema#comment> "BiologicalRisk concept in the medical device ontology."@en .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#BiologicalRisk> <http://www.w3.org/2000/01/rdf-schema#label> "BiologicalRisk"@en .
+# 
+# http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#ClassA
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#ClassA> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#ClassA> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#RiskClass> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#ClassA> <http://www.w3.org/2000/01/rdf-schema#comment> "ClassA concept in the medical device ontology."@en .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#ClassA> <http://www.w3.org/2000/01/rdf-schema#label> "ClassA"@en .
+# 
+# http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#ClassB
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#ClassB> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#ClassB> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#RiskClass> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#ClassB> <http://www.w3.org/2000/01/rdf-schema#comment> "ClassB concept in the medical device ontology."@en .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#ClassB> <http://www.w3.org/2000/01/rdf-schema#label> "ClassB"@en .
+# 
+# http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#ClassC
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#ClassC> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#ClassC> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#RiskClass> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#ClassC> <http://www.w3.org/2000/01/rdf-schema#comment> "ClassC concept in the medical device ontology."@en .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#ClassC> <http://www.w3.org/2000/01/rdf-schema#label> "ClassC"@en .
+# 
+# http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#ClassD
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#ClassD> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#ClassD> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#RiskClass> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#ClassD> <http://www.w3.org/2000/01/rdf-schema#comment> "ClassD concept in the medical device ontology."@en .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#ClassD> <http://www.w3.org/2000/01/rdf-schema#label> "ClassD"@en .
+# 
+# http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#ClassI
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#ClassI> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#ClassI> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#RiskClass> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#ClassI> <http://www.w3.org/2000/01/rdf-schema#comment> "ClassI concept in the medical device ontology."@en .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#ClassI> <http://www.w3.org/2000/01/rdf-schema#label> "ClassI"@en .
+# 
+# http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#ClassIII
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#ClassIII> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#ClassIII> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#RiskClass> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#ClassIII> <http://www.w3.org/2000/01/rdf-schema#comment> "ClassIII concept in the medical device ontology."@en .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#ClassIII> <http://www.w3.org/2000/01/rdf-schema#label> "ClassIII"@en .
+# 
+# http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#ClassIIa
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#ClassIIa> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#ClassIIa> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#RiskClass> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#ClassIIa> <http://www.w3.org/2000/01/rdf-schema#comment> "ClassIIa concept in the medical device ontology."@en .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#ClassIIa> <http://www.w3.org/2000/01/rdf-schema#label> "ClassIIa"@en .
+# 
+# http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#ClassIIb
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#ClassIIb> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#ClassIIb> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#RiskClass> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#ClassIIb> <http://www.w3.org/2000/01/rdf-schema#comment> "ClassIIb concept in the medical device ontology."@en .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#ClassIIb> <http://www.w3.org/2000/01/rdf-schema#label> "ClassIIb"@en .
+# 
+# http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#Closed
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#Closed> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#Closed> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#ActionStatus> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#Closed> <http://www.w3.org/2000/01/rdf-schema#comment> "Closed concept in the medical device ontology."@en .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#Closed> <http://www.w3.org/2000/01/rdf-schema#label> "Closed"@en .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#Closed> <http://www.w3.org/2004/02/skos/core#definition> "Closed concept in the medical device ontology."@en .
+# 
+# http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#CompetentAuthority
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#CompetentAuthority> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#CompetentAuthority> <http://www.w3.org/2000/01/rdf-schema#comment> "CompetentAuthority concept in the medical device ontology."@en .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#CompetentAuthority> <http://www.w3.org/2000/01/rdf-schema#label> "CompetentAuthority"@en .
+# 
+# http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#CorrectiveActionType
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#CorrectiveActionType> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#CorrectiveActionType> <http://www.w3.org/2000/01/rdf-schema#comment> "CorrectiveActionType concept in the medical device ontology."@en .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#CorrectiveActionType> <http://www.w3.org/2000/01/rdf-schema#label> "CorrectiveActionType"@en .
+# 
+# http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#Country
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#Country> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#Country> <http://www.w3.org/2000/01/rdf-schema#comment> "Country concept in the medical device ontology."@en .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#Country> <http://www.w3.org/2000/01/rdf-schema#label> "Country"@en .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#Country> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <https://dbpedia.org/resource/Spain> .
+# 
+# http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#Critical
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#Critical> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#Critical> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#SeverityLevel> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#Critical> <http://www.w3.org/2000/01/rdf-schema#comment> "Critical concept in the medical device ontology."@en .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#Critical> <http://www.w3.org/2000/01/rdf-schema#label> "Critical"@en .
+# 
+# http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#CriticalRisk
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#CriticalRisk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#CriticalRisk> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#Risk> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#CriticalRisk> <http://www.w3.org/2000/01/rdf-schema#comment> "CriticalRisk concept in the medical device ontology."@en .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#CriticalRisk> <http://www.w3.org/2000/01/rdf-schema#label> "CriticalRisk"@en .
+# 
+# http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#DeviceType
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#DeviceType> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#DeviceType> <http://www.w3.org/2000/01/rdf-schema#comment> "DeviceType concept in the medical device ontology."@en .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#DeviceType> <http://www.w3.org/2000/01/rdf-schema#label> "DeviceType"@en .
+# 
+# http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#FieldSafetyCorrectiveAction
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#FieldSafetyCorrectiveAction> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#FieldSafetyCorrectiveAction> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid1 .
+_:genid1 <http://www.w3.org/2002/07/owl#onClass> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#Incident> .
+_:genid1 <http://www.w3.org/2002/07/owl#qualifiedCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid1 <http://www.w3.org/2002/07/owl#onProperty> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#correctsIncident> .
+_:genid1 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#FieldSafetyCorrectiveAction> <http://www.w3.org/2000/01/rdf-schema#comment> "A corrective action taken to reduce a risk associated with a reported medical device incident."@en .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#FieldSafetyCorrectiveAction> <http://www.w3.org/2000/01/rdf-schema#label> "FieldSafetyCorrectiveAction"@en .
+# 
+# http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#High
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#High> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#High> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#ProbabilityLevel> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#High> <http://www.w3.org/2000/01/rdf-schema#comment> "High concept in the medical device ontology."@en .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#High> <http://www.w3.org/2000/01/rdf-schema#label> "High"@en .
+# 
+# http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#IVDR
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#IVDR> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#IVDR> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#RegulatoryFramework> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#IVDR> <http://www.w3.org/2000/01/rdf-schema#comment> "IVDR concept in the medical device ontology."@en .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#IVDR> <http://www.w3.org/2000/01/rdf-schema#label> "IVDR"@en .
+# 
+# http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#ImplantableActiveDevice
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#ImplantableActiveDevice> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#ImplantableActiveDevice> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#MedicalDevice> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#ImplantableActiveDevice> <http://www.w3.org/2000/01/rdf-schema#comment> "ImplantableActiveDevice concept in the medical device ontology."@en .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#ImplantableActiveDevice> <http://www.w3.org/2000/01/rdf-schema#label> "ImplantableActiveDevice"@en .
+# 
+# http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#ImplantableDevice
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#ImplantableDevice> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#ImplantableDevice> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#MedicalDevice> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#ImplantableDevice> <http://www.w3.org/2000/01/rdf-schema#comment> "ImplantableDevice concept in the medical device ontology."@en .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#ImplantableDevice> <http://www.w3.org/2000/01/rdf-schema#label> "ImplantableDevice"@en .
+# 
+# http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#InSituCorrection
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#InSituCorrection> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#InSituCorrection> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#FieldSafetyCorrectiveAction> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#InSituCorrection> <http://www.w3.org/2000/01/rdf-schema#comment> "InSituCorrection concept in the medical device ontology."@en .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#InSituCorrection> <http://www.w3.org/2000/01/rdf-schema#label> "InSituCorrection"@en .
+# 
+# http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#InVitroDiagnosticDevice
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#InVitroDiagnosticDevice> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#InVitroDiagnosticDevice> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#MedicalDevice> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#InVitroDiagnosticDevice> <http://www.w3.org/2000/01/rdf-schema#comment> "InVitroDiagnosticDevice concept in the medical device ontology."@en .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#InVitroDiagnosticDevice> <http://www.w3.org/2000/01/rdf-schema#label> "InVitroDiagnosticDevice"@en .
+# 
+# http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#Incident
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#Incident> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#Incident> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid2 .
+_:genid2 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#Risk> .
+_:genid2 <http://www.w3.org/2002/07/owl#onProperty> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#hasAssociatedRisk> .
+_:genid2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#Incident> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid3 .
+_:genid3 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#MedicalDevice> .
+_:genid3 <http://www.w3.org/2002/07/owl#onProperty> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#involvesDevice> .
+_:genid3 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#Incident> <http://www.w3.org/2000/01/rdf-schema#comment> "A reported event associated with a medical device, risk, or adverse outcome."@en .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#Incident> <http://www.w3.org/2000/01/rdf-schema#label> "Incident"@en .
+# 
+# http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#IncidentType
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#IncidentType> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#IncidentType> <http://www.w3.org/2000/01/rdf-schema#comment> "IncidentType concept in the medical device ontology."@en .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#IncidentType> <http://www.w3.org/2000/01/rdf-schema#label> "IncidentType"@en .
+# 
+# http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#IncidentWithCorrectiveAction
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#IncidentWithCorrectiveAction> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#IncidentWithCorrectiveAction> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#Incident> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#IncidentWithCorrectiveAction> <http://www.w3.org/2000/01/rdf-schema#comment> "IncidentWithCorrectiveAction concept in the medical device ontology."@en .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#IncidentWithCorrectiveAction> <http://www.w3.org/2000/01/rdf-schema#label> "IncidentWithCorrectiveAction"@en .
+# 
+# http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#InjuryRisk
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#InjuryRisk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#InjuryRisk> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#Risk> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#InjuryRisk> <http://www.w3.org/2000/01/rdf-schema#comment> "InjuryRisk concept in the medical device ontology."@en .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#InjuryRisk> <http://www.w3.org/2000/01/rdf-schema#label> "InjuryRisk"@en .
+# 
+# http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#Low
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#Low> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#Low> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#ProbabilityLevel> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#Low> <http://www.w3.org/2000/01/rdf-schema#comment> "Low concept in the medical device ontology."@en .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#Low> <http://www.w3.org/2000/01/rdf-schema#label> "Low"@en .
+# 
+# http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#MDR
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#MDR> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#MDR> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#RegulatoryFramework> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#MDR> <http://www.w3.org/2000/01/rdf-schema#comment> "MDR concept in the medical device ontology."@en .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#MDR> <http://www.w3.org/2000/01/rdf-schema#label> "MDR"@en .
+# 
+# http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#MalfunctionRisk
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#MalfunctionRisk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#MalfunctionRisk> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#Risk> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#MalfunctionRisk> <http://www.w3.org/2000/01/rdf-schema#comment> "MalfunctionRisk concept in the medical device ontology."@en .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#MalfunctionRisk> <http://www.w3.org/2000/01/rdf-schema#label> "MalfunctionRisk"@en .
+# 
+# http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#Manufacturer
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#Manufacturer> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#Manufacturer> <http://www.w3.org/2000/01/rdf-schema#comment> "An organization responsible for manufacturing or placing a medical device on the market."@en .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#Manufacturer> <http://www.w3.org/2000/01/rdf-schema#label> "Manufacturer"@en .
+# 
+# http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#MedicalDevice
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#MedicalDevice> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#MedicalDevice> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid4 .
+_:genid4 <http://www.w3.org/2002/07/owl#onClass> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#Manufacturer> .
+_:genid4 <http://www.w3.org/2002/07/owl#qualifiedCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid4 <http://www.w3.org/2002/07/owl#onProperty> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#hasManufacturer> .
+_:genid4 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#MedicalDevice> <http://www.w3.org/2000/01/rdf-schema#comment> "A device intended for medical purposes and regulated under MDR or IVDR."@en .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#MedicalDevice> <http://www.w3.org/2000/01/rdf-schema#label> "MedicalDevice"@en .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#MedicalDevice> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <https://dbpedia.org/resource/Medical_device> .
+# 
+# http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#Medium
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#Medium> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#Medium> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#ProbabilityLevel> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#Medium> <http://www.w3.org/2000/01/rdf-schema#comment> "Medium concept in the medical device ontology."@en .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#Medium> <http://www.w3.org/2000/01/rdf-schema#label> "Medium"@en .
+# 
+# http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#Minor
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#Minor> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#Minor> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#SeverityLevel> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#Minor> <http://www.w3.org/2000/01/rdf-schema#comment> "Minor concept in the medical device ontology."@en .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#Minor> <http://www.w3.org/2000/01/rdf-schema#label> "Minor"@en .
+# 
+# http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#NearMissIncident
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#NearMissIncident> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#NearMissIncident> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#Incident> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#NearMissIncident> <http://www.w3.org/2000/01/rdf-schema#comment> "NearMissIncident concept in the medical device ontology."@en .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#NearMissIncident> <http://www.w3.org/2000/01/rdf-schema#label> "NearMissIncident"@en .
+# 
+# http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#Open
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#Open> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#Open> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#ActionStatus> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#Open> <http://www.w3.org/2000/01/rdf-schema#comment> "Open concept in the medical device ontology."@en .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#Open> <http://www.w3.org/2000/01/rdf-schema#label> "Open"@en .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#Open> <http://www.w3.org/2004/02/skos/core#definition> "Open concept in the medical device ontology."@en .
+# 
+# http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#PatientSex
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#PatientSex> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#PatientSex> <http://www.w3.org/2000/01/rdf-schema#comment> "PatientSex concept in the medical device ontology."@en .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#PatientSex> <http://www.w3.org/2000/01/rdf-schema#label> "PatientSex"@en .
+# 
+# http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#ProbabilityLevel
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#ProbabilityLevel> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#ProbabilityLevel> <http://www.w3.org/2000/01/rdf-schema#comment> "A classification of the estimated likelihood of a risk occurring."@en .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#ProbabilityLevel> <http://www.w3.org/2000/01/rdf-schema#label> "ProbabilityLevel"@en .
+# 
+# http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#Recall
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#Recall> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#Recall> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#FieldSafetyCorrectiveAction> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#Recall> <http://www.w3.org/2000/01/rdf-schema#comment> "Recall concept in the medical device ontology."@en .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#Recall> <http://www.w3.org/2000/01/rdf-schema#label> "Recall"@en .
+# 
+# http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#RegulatoryFramework
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#RegulatoryFramework> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#RegulatoryFramework> <http://www.w3.org/2000/01/rdf-schema#comment> "A European regulatory framework under which a medical device is assessed."@en .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#RegulatoryFramework> <http://www.w3.org/2000/01/rdf-schema#label> "Regulatory framework"@en .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#RegulatoryFramework> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <https://dbpedia.org/resource/Regulation> .
+# 
+# http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#ReusableDevice
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#ReusableDevice> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#ReusableDevice> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#MedicalDevice> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#ReusableDevice> <http://www.w3.org/2000/01/rdf-schema#comment> "ReusableDevice concept in the medical device ontology."@en .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#ReusableDevice> <http://www.w3.org/2000/01/rdf-schema#label> "ReusableDevice"@en .
+# 
+# http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#Risk
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#Risk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#Risk> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid5 .
+_:genid5 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#ProbabilityLevel> .
+_:genid5 <http://www.w3.org/2002/07/owl#onProperty> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#hasProbability> .
+_:genid5 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#Risk> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid6 .
+_:genid6 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#SeverityLevel> .
+_:genid6 <http://www.w3.org/2002/07/owl#onProperty> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#hasSeverity> .
+_:genid6 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#Risk> <http://www.w3.org/2000/01/rdf-schema#comment> "A potential hazard or adverse outcome associated with a medical device."@en .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#Risk> <http://www.w3.org/2000/01/rdf-schema#label> "Risk"@en .
+# 
+# http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#RiskCategory
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#RiskCategory> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#RiskCategory> <http://www.w3.org/2000/01/rdf-schema#comment> "RiskCategory concept in the medical device ontology."@en .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#RiskCategory> <http://www.w3.org/2000/01/rdf-schema#label> "RiskCategory"@en .
+# 
+# http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#RiskClass
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#RiskClass> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#RiskClass> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#BiologicalRisk> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#RiskClass> <http://www.w3.org/2000/01/rdf-schema#comment> "A regulatory classification indicating the risk level of a medical device."@en .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#RiskClass> <http://www.w3.org/2000/01/rdf-schema#label> "RiskClass"@en .
+# 
+# http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#RiskType
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#RiskType> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#RiskType> <http://www.w3.org/2000/01/rdf-schema#comment> "RiskType concept in the medical device ontology."@en .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#RiskType> <http://www.w3.org/2000/01/rdf-schema#label> "RiskType"@en .
+# 
+# http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#SafetyAlert
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#SafetyAlert> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#SafetyAlert> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#FieldSafetyCorrectiveAction> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#SafetyAlert> <http://www.w3.org/2000/01/rdf-schema#comment> "SafetyAlert concept in the medical device ontology."@en .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#SafetyAlert> <http://www.w3.org/2000/01/rdf-schema#label> "SafetyAlert"@en .
+# 
+# http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#Serious
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#Serious> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#Serious> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#SeverityLevel> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#Serious> <http://www.w3.org/2000/01/rdf-schema#comment> "Serious concept in the medical device ontology."@en .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#Serious> <http://www.w3.org/2000/01/rdf-schema#label> "Serious"@en .
+# 
+# http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#SeriousIncident
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#SeriousIncident> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#SeriousIncident> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#Incident> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#SeriousIncident> <http://www.w3.org/2000/01/rdf-schema#comment> "SeriousIncident concept in the medical device ontology."@en .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#SeriousIncident> <http://www.w3.org/2000/01/rdf-schema#label> "SeriousIncident"@en .
+# 
+# http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#SeverityLevel
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#SeverityLevel> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#SeverityLevel> <http://www.w3.org/2000/01/rdf-schema#comment> "A classification of the seriousness of a risk or incident."@en .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#SeverityLevel> <http://www.w3.org/2000/01/rdf-schema#label> "SeverityLevel"@en .
+# 
+# http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#SoftwareRisk
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#SoftwareRisk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#SoftwareRisk> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#Risk> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#SoftwareRisk> <http://www.w3.org/2000/01/rdf-schema#comment> "SoftwareRisk concept in the medical device ontology."@en .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#SoftwareRisk> <http://www.w3.org/2000/01/rdf-schema#label> "SoftwareRisk"@en .
+# 
+# http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#SoftwareUpdate
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#SoftwareUpdate> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#SoftwareUpdate> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#FieldSafetyCorrectiveAction> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#SoftwareUpdate> <http://www.w3.org/2000/01/rdf-schema#comment> "SoftwareUpdate concept in the medical device ontology."@en .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#SoftwareUpdate> <http://www.w3.org/2000/01/rdf-schema#label> "SoftwareUpdate"@en .
+# 
+# http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#UsabilityRisk
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#UsabilityRisk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#UsabilityRisk> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#Risk> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#UsabilityRisk> <http://www.w3.org/2000/01/rdf-schema#comment> "UsabilityRisk concept in the medical device ontology."@en .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#UsabilityRisk> <http://www.w3.org/2000/01/rdf-schema#label> "UsabilityRisk"@en .
+# 
+# 
+# 
+# #################################################################
+# #
+# #    Individuals
+# #
+# #################################################################
+# 
+# 
+# http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#CriticalSeverity
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#CriticalSeverity> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#CriticalSeverity> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#Critical> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#CriticalSeverity> <http://www.w3.org/2000/01/rdf-schema#comment> "Example individual CriticalSeverity."@en .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#CriticalSeverity> <http://www.w3.org/2000/01/rdf-schema#label> "CriticalSeverity"@en .
+# 
+# http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#DEV-001
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#DEV-001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#DEV-001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#MedicalDevice> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#DEV-001> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#hasManufacturer> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#MAN-001> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#DEV-001> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#deviceId> "DEV-001" .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#DEV-001> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#deviceName> "HeartMate 3 LVAD" .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#DEV-001> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#isActive> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#DEV-001> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#isIVD> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#DEV-001> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#isImplantable> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#DEV-001> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#udiDi> "UDI-DEV-001" .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#DEV-001> <http://www.w3.org/2000/01/rdf-schema#comment> "Example individual DEV-001."@en .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#DEV-001> <http://www.w3.org/2000/01/rdf-schema#label> "DEV-001"@en .
+# 
+# http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#FSCA-001
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#FSCA-001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#FSCA-001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#FieldSafetyCorrectiveAction> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#FSCA-001> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#correctsIncident> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#INC-001> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#FSCA-001> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#hasActionType> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#SafetyAlertType> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#FSCA-001> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#hasStatus> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#OpenStatus> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#FSCA-001> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#actionDate> "2024-02-01"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#FSCA-001> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#devicesAffected> "120"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#FSCA-001> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#fscaId> "FSCA-001" .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#FSCA-001> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#scope> "European Union" .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#FSCA-001> <http://www.w3.org/2000/01/rdf-schema#comment> "Example individual FSCA-001."@en .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#FSCA-001> <http://www.w3.org/2000/01/rdf-schema#label> "FSCA-001"@en .
+# 
+# http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#INC-001
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#INC-001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#INC-001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#Incident> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#INC-001> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#hasAssociatedRisk> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#RSK-003> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#INC-001> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#involvesDevice> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#DEV-001> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#INC-001> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#reportedBy> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#MAN-001> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#INC-001> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#correctiveActionTaken> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#INC-001> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#incidentId> "INC-001" .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#INC-001> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#patientAge> "58"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#INC-001> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#reportDate> "2024-01-15"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#INC-001> <http://www.w3.org/2000/01/rdf-schema#comment> "Example individual INC-001."@en .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#INC-001> <http://www.w3.org/2000/01/rdf-schema#label> "INC-001"@en .
+# 
+# http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#MAN-001
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#MAN-001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#MAN-001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#Manufacturer> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#MAN-001> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#contactEmail> "contact@medtronic.example" .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#MAN-001> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#manufacturerId> "MAN-001" .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#MAN-001> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#manufacturerName> "Medtronic plc" .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#MAN-001> <http://www.w3.org/2000/01/rdf-schema#comment> "Example individual MAN-001."@en .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#MAN-001> <http://www.w3.org/2000/01/rdf-schema#label> "MAN-001"@en .
+# 
+# http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#OpenStatus
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#OpenStatus> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#OpenStatus> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#Open> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#OpenStatus> <http://www.w3.org/2000/01/rdf-schema#comment> "Example individual OpenStatus."@en .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#OpenStatus> <http://www.w3.org/2000/01/rdf-schema#label> "OpenStatus"@en .
+# 
+# http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#RSK-003
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#RSK-003> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#RSK-003> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#Risk> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#RSK-003> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#hasSeverity> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#CriticalSeverity> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#RSK-003> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#description> "Risk of thrombosis associated with the use of the device." .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#RSK-003> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#imdrfCode> "IMDRF-A03" .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#RSK-003> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#riskId> "RSK-003" .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#RSK-003> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#riskName> "Thrombosis - device-related" .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#RSK-003> <http://www.w3.org/2000/01/rdf-schema#comment> "Example individual RSK-003."@en .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#RSK-003> <http://www.w3.org/2000/01/rdf-schema#label> "RSK-003"@en .
+# 
+# http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#SafetyAlertType
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#SafetyAlertType> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#SafetyAlertType> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#SafetyAlert> .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#SafetyAlertType> <http://www.w3.org/2000/01/rdf-schema#comment> "Example individual SafetyAlertType."@en .
+<http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#SafetyAlertType> <http://www.w3.org/2000/01/rdf-schema#label> "SafetyAlertType"@en .
+# 
+# 
+# 
+# #################################################################
+# #
+# #    Rules
+# #
+# #################################################################
+# 
+# 
+<urn:swrl:var#d> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#Variable> .
+<urn:swrl:var#i> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#Variable> .
+<urn:swrl:var#r> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#Variable> .
+<urn:swrl:var#s> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#Variable> .
+_:genid16 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#Imp> .
+_:genid16 <http://www.w3.org/2003/11/swrl#body> _:genid19 .
+_:genid19 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid17 .
+_:genid17 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid17 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid18 .
+_:genid18 <http://www.w3.org/2003/11/swrl#argument2> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+_:genid18 <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#i> .
+_:genid18 <http://www.w3.org/2003/11/swrl#propertyPredicate> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#correctiveActionTaken> .
+_:genid18 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom> .
+_:genid17 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#AtomList> .
+_:genid19 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid20 .
+_:genid20 <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#i> .
+_:genid20 <http://www.w3.org/2003/11/swrl#classPredicate> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#Incident> .
+_:genid20 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#ClassAtom> .
+_:genid19 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#AtomList> .
+_:genid16 <http://www.w3.org/2003/11/swrl#head> _:genid21 .
+_:genid21 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid21 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid22 .
+_:genid22 <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#i> .
+_:genid22 <http://www.w3.org/2003/11/swrl#classPredicate> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#IncidentWithCorrectiveAction> .
+_:genid22 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#ClassAtom> .
+_:genid21 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#AtomList> .
+_:genid23 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#Imp> .
+_:genid23 <http://www.w3.org/2003/11/swrl#body> _:genid28 .
+_:genid28 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid26 .
+_:genid26 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid24 .
+_:genid24 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid24 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid25 .
+_:genid25 <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#s> .
+_:genid25 <http://www.w3.org/2003/11/swrl#classPredicate> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#Critical> .
+_:genid25 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#ClassAtom> .
+_:genid24 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#AtomList> .
+_:genid26 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid27 .
+_:genid27 <http://www.w3.org/2003/11/swrl#argument2> <urn:swrl:var#s> .
+_:genid27 <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#r> .
+_:genid27 <http://www.w3.org/2003/11/swrl#propertyPredicate> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#hasSeverity> .
+_:genid27 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#IndividualPropertyAtom> .
+_:genid26 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#AtomList> .
+_:genid28 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid29 .
+_:genid29 <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#r> .
+_:genid29 <http://www.w3.org/2003/11/swrl#classPredicate> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#Risk> .
+_:genid29 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#ClassAtom> .
+_:genid28 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#AtomList> .
+_:genid23 <http://www.w3.org/2003/11/swrl#head> _:genid30 .
+_:genid30 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid30 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid31 .
+_:genid31 <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#r> .
+_:genid31 <http://www.w3.org/2003/11/swrl#classPredicate> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#CriticalRisk> .
+_:genid31 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#ClassAtom> .
+_:genid30 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#AtomList> .
+_:genid7 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#Imp> .
+_:genid7 <http://www.w3.org/2003/11/swrl#body> _:genid12 .
+_:genid12 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid10 .
+_:genid10 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid8 .
+_:genid8 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid8 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid9 .
+_:genid9 <http://www.w3.org/2003/11/swrl#argument2> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+_:genid9 <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#d> .
+_:genid9 <http://www.w3.org/2003/11/swrl#propertyPredicate> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#isActive> .
+_:genid9 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom> .
+_:genid8 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#AtomList> .
+_:genid10 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid11 .
+_:genid11 <http://www.w3.org/2003/11/swrl#argument2> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+_:genid11 <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#d> .
+_:genid11 <http://www.w3.org/2003/11/swrl#propertyPredicate> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#isImplantable> .
+_:genid11 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom> .
+_:genid10 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#AtomList> .
+_:genid12 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid13 .
+_:genid13 <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#d> .
+_:genid13 <http://www.w3.org/2003/11/swrl#classPredicate> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#MedicalDevice> .
+_:genid13 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#ClassAtom> .
+_:genid12 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#AtomList> .
+_:genid7 <http://www.w3.org/2003/11/swrl#head> _:genid14 .
+_:genid14 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid14 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid15 .
+_:genid15 <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#d> .
+_:genid15 <http://www.w3.org/2003/11/swrl#classPredicate> <http://www.semanticweb.org/robgm/ontologies/medical-device-ontology#ImplantableActiveDevice> .
+_:genid15 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#ClassAtom> .
+_:genid14 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#AtomList> .
+# Generated by the OWL API (version 5.1.18) https://github.com/owlcs/owlapi/
